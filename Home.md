@@ -1,7 +1,7 @@
 # Welcome to the API-Project Wiki!
 
 backend/routes/api/spots.js 
-[
+
 router.get('/', async (req, res) => {
     const errors = {};
     let { page, size, maxLat, minLat, minLng, maxLng, minPrice, maxPrice } = req.query;
@@ -128,7 +128,9 @@ router.get('/', async (req, res) => {
         size: size
       });
   });
-]
+***
+
+
   
 ## 1. Was there something that you really struggled with and had to come up with a creative solution for?
 In this code snippet, one aspect that was a creative solution is the error handling for validating the query parameters. Instead of using multiple if-else statements for each validation check, an object called errors is used to store the error messages. The code iterates through the query parameters and checks for various conditions, such as checking if the page is within a valid range or if the size is between 1 and 20. Any errors encountered are added to the errors object. This approach allows for a more concise and maintainable way of handling validation errors.
