@@ -1,8 +1,7 @@
-# Welcome to the API-Project wiki!
+# Welcome to the API-Project Wiki!
 
 backend/routes/api/spots.js 
 
-***
 router.get('/', async (req, res) => {
     const errors = {};
     let { page, size, maxLat, minLat, minLng, maxLng, minPrice, maxPrice } = req.query;
@@ -129,7 +128,6 @@ router.get('/', async (req, res) => {
         size: size
       });
   });
-***
 
   
 ## 1. Was there something that you really struggled with and had to come up with a creative solution for?
